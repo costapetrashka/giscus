@@ -1,0 +1,12 @@
+{
+  "origins": [
+    "https://ar.team",
+    "https://costapetrashka.com",
+    "https://daryapetrashka.com"
+  ],
+  "originsRegex": [
+    "^https://([a-z0-9-]+\\.)+ar\\.team$",
+    "^https://([a-z0-9-]+\\.)+costapetrashka\\.com$",
+    "^https://([a-z0-9-]+\\.)+daryapetrashka\\.com$"
+  ]
+}
